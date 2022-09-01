@@ -1,12 +1,51 @@
-# Weighted distributions
+# Weighted Distribution
+The dist operator allows you to create weighted distribution. **dist** is an operator that takes a list of values and weights.
+The value which is more weight, the occurrence of that value in randomization is more.
+
+There are two types of distribution operators.
+
+## 1.  := operator
+The  := operator assigns the specified weight to the item or , if the item is a range , specified value to every value in the range. 
+
+**Syntax**
+
+`value := weight`
+
+     packet dist {5 := 10, [8:10] := 20};
+ 
+      for packet == 5 , weight 10
+
+      packet == 8 , weight 20
+
+      packet == 9 , weight 20
+
+      packet == 10 , weight 20
+
+**Lab link**
+
+**lab output link**
 
 
+## 2. :/ operator
 
+The :/ operator assigns the specified weight to the item or,  if the item is a range,  to the range as a whole. If there are n values in the range, the weight of each value is range_weight / n
 
+**Syntax**
+` value :/ weight
 
+       var dist { 5 :/ 10, [10:12] :/ 8 };
 
+        for var == 5, weight 10
 
+        var == 8, weight 8/3
 
+        var ==9 , weight 8/3
+
+        var == 10, weight 8/3
+
+**Lab link**
+
+**lab output link**
 
 
 
