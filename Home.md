@@ -35,6 +35,7 @@ For range of value ([ range1 : range2]);
 assign weight/ (num of value) to each value in that range.
 
 **Syntax**
+
 ` value :/ weight`
        var dist { 5 :/ 10, [10:12] :/ 8 };
 
