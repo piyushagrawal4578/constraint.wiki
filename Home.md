@@ -53,8 +53,30 @@ assign weight/ (num of value) to each value in that range.
 **lab output link**
 
 
+# Implication Constraint
+
+The implication operator is used to declare the conditional relations between two variables. The implication operator is placed between the expression and constraint
+
+implication operator is denoted by Implication operator is denoted by the symbol **->**   
+
+## Implication operator 
+
+The implication operator **->** is used in a constraint expression to show conditional relationship between two variables . The implication operator is placed between the expression and constraint.
+
+If the expression on the LHS of implication operator **->** is true , then the constraint expression on the RHS will be satisfied. If the LHS is not true, then RHS expression is not considered.
+
+**Lab link**
+
+**lab output link**
 
 
+## if-else Constraint
+ The **if-else**  block allows conditional execution of constraint . If the expression is true, all the constraints in the first constraint-block must be satisfied, otherwise all the constraints in the optional else constraint must be satisfied.  
+
+
+**Lab link**
+
+**lab output link**
 
 
 
