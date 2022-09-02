@@ -37,7 +37,8 @@ assign weight/ (num of value) to each value in that range.
 **Syntax**
 
 ` value :/ weight`
-       var dist { 5 :/ 10, [10:12] :/ 8 };
+
+        var dist { 5 :/ 10, [10:12] :/ 8 };
 
         for var == 5, weight 10
 
