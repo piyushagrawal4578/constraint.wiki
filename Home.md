@@ -132,6 +132,9 @@ The inverted inside is opposite of inside operator. It can be achieved by just p
 
 **lab output link**
 
+### Bidirectional constraint     
+Constraints are solved bidirectionally, which means constraints on all random variables will be solved parallel.    
+Constraints solve parallelly for all random variables and make sure no constraint fails.
 
 
 
