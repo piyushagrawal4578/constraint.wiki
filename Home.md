@@ -2,7 +2,7 @@
 The dist operator allows you to create weighted distribution. **dist** is an operator that takes a list of values and weights.
 The value which is more weight, the occurrence of that value in randomization is more. The **dist** operator is helpful whenever to have weighted distribution during randomization. 
 
-There are two types of distribution operators.
+There are two types of distribution operators
 
 ## 1.  := operator
 The  := operator assigns the specified weight to the item or , if the item is a range , specified value to every value in the range. 
