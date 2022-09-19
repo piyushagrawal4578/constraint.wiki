@@ -15,7 +15,7 @@ The := operator assigns the specified weight to the item or, if the item is a ra
  Value - Random value of the variable       
  Weightage - weight for random variable i.e. occurrence of value can be specified
 
-**Example:**   
+**Example:**        
             class myWorld;
             // random variable declared using the rand keyword
             rand bit [3:0] value1;
