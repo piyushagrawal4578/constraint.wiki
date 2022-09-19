@@ -1,5 +1,6 @@
 # Weighted Distribution
-The dist operator allows you to create the weighted distribution. **dist** is an operator that takes a list of values and weights, separated by **:=** or **:/** operator.
+The dist operator allows you to create the weighted distribution. **dist** is an operator that takes a list of values and weights, separated by **:=** or 
+ **:/** operator.
 The value which is more weight, the occurrence of that value in randomization is more. The **dist** operator is helpful whenever to have weighted distribution during randomization. 
 
 There are two types of distribution operators
@@ -25,6 +26,8 @@ Hence the probability of choosing 5 is 10/70 and the probability of choosing a v
       packet == 9 , weight 20
 
       packet == 10 , weight 20
+
+
 
 **GitHub Lab code link**
 
@@ -61,9 +64,11 @@ In this, 5 has appeared more than the other because it has the highest weight.
 
         var == 10, weight 8/3
 
-**Lab link**
 
-**lab output link**
+
+**GitHub Lab code link**
+
+**GitHub lab Uutput link**
 
 
 # Implication Constraint
@@ -120,23 +125,36 @@ If the expression on the LHS of implication operator **->** is true , then the c
 
 
 # Inside constraint
- The inside keyword is used to check if a given value is lies within the range.
-The values contain by the inside block can be variable, constant or range.
- 
-In inside block, we write inside keyword followed by curly braces{}
+The inside keyword is used to check if a given value is lies within the range.
+The values contained by the inside block can be variable, constant or range. **inside** construct includes both upper and lower limit and it gathers all values and chooses between the values with equal probability.    
+In the inside block, we write inside keyword followed by curly braces{}
 
 **Syntax**
  
  `constraint const_name { variable inside { values or range };}`
 
-**Lab link**
+**Example:**
 
-**lab output link**
+
+                int i ;
+                class1 pqr;
+                pqr=new(); 
+    $display("-----Output for inside constraint-----");
+ 
+           for (int i =1; i<7;i++)begin
+       //The .randomize() function is used to randomize properties of an object of a class    
+              void'(pqr.randomize());      
+        $display("[%0t] @ iteration: %0d -----> var1=%0d",$time,i,pqr.var1);
+
+**GitHub Lab code link**
+
+**GitHub lab Output link**
 
 
 # Inverted inside
 
-The inverted inside is opposite of inside operator. It can be achieved by just placing a not symbol **!** before it. 
+The inverted inside is the opposite of the inside operator. It can be achieved by just placing a not symbol **!** before it.    
+If we want to generate a value that should not be inside a range of values (range_of_values), here we can use the inside operator with negation
 
 **Syntax**
 ` constraint const_name { !(variable inside { values or range });}`
