@@ -10,7 +10,10 @@ The := operator assigns the specified weight to the item or, if the item is a ra
 
 **Syntax**
 
-`value := weight`
+`value := weightage`
+
+  Value - Random value of the variable
+  Weightage - weight for random variable i.e. occurrence of value can be specified
 
 **Example:**
 
