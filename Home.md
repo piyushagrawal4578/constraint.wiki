@@ -15,17 +15,13 @@ The := operator assigns the specified weight to the item or, if the item is a ra
  Value - Random value of the variable       
  Weightage - weight for random variable i.e. occurrence of value can be specified
 
-**Example:**
-
-In this example, the weight of 5 is 10, while 8 through 10 is 20, for a total of 70.   
-Hence the probability of choosing 5 is 10/70 and the probability of choosing a value between 8 and 10 is 20/70. In this 8 through 10 have appeared more than 5 because they have a higher weight and are chosen more often.
- 
+**Example:**   
             class myWorld;
             // random variable declared using the rand keyword
             rand bit [3:0] value1;
             //constraint block
-            //In this, the weight of 1 is 30,6 is 40 and 7 is 20
-            //while 2 through 5 is 60
+            //In this, the weight of 1 is 30, 6 is 70, and 7 is 20
+            //while 2 through 5 is 40
     
             constraint m_var { value1 dist { 1:=30, [2:5]:=40, 6:=70, 7:=20};}
             endclass
@@ -46,6 +42,11 @@ Hence the probability of choosing 5 is 10/70 and the probability of choosing a v
             end
             end
            endmodule
+
+In this example, the weight of 1 is 30, 6 is 70, and 7 is 20  while 2 through 5 is 40, for a total of 280.   
+Hence the probability of choosing 1 is 30/280, 6 is 70/280, 7 is 20/280 and the probability of choosing a value between 2 and 5 is 40/280. In this 6 have appeared more because they have a higher weight and are chosen more often.
+
+**Output snap:**
 
 **GitHub Lab code link**
 
