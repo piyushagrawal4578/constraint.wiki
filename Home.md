@@ -75,7 +75,7 @@ In this, 5 has appeared more than the other because it has the highest weight.
 
 The implication operator is used to declare the conditional relations between two variables. The implication operator is placed between the expression and constraint
 
-implication operator is denoted by Implication operator is denoted by the symbol **->**   
+implication operator is denoted by the symbol **->**   
 
 ## Implication operator 
 
@@ -89,12 +89,12 @@ If the expression on the LHS of implication operator **->** is true , then the c
 
 
 ## if-else Constraint
- The **if-else**  block allows conditional execution of constraint . If the expression is true, all the constraints in the first constraint-block must be satisfied, otherwise all the constraints in the optional else constraint must be satisfied.  
+ The **if-else**  block allows conditional execution of constraint. If the expression is true, all the constraints in the first constraint-block must be satisfied, otherwise, all the constraints in the optional else constraint must be satisfied.  
 
 
-**Lab link**
+**GitHub Lab code link**
 
-**lab output link**
+**GitHub lab Output link**
 
 
 
@@ -125,8 +125,8 @@ If the expression on the LHS of implication operator **->** is true , then the c
 
 
 # Inside constraint
-The inside keyword is used to check if a given value is lies within the range.
-The values contained by the inside block can be variable, constant or range. **inside** construct includes both upper and lower limit and it gathers all values and chooses between the values with equal probability.    
+The inside keyword is used to check if a given value lies within the range.
+The values contained by the inside block can be variable, constant, or range. **inside** construct includes both upper and lower limits and it gathers all values and chooses between the values with equal probability.    
 In the inside block, we write inside keyword followed by curly braces{}
 
 **Syntax**
@@ -156,7 +156,7 @@ In the inside block, we write inside keyword followed by curly braces{}
 The inverted inside is the opposite of the inside operator. It can be achieved by just placing a not symbol **!** before it.    
 If we want to generate a value that should not be inside a range of values (range_of_values), here we can use the inside operator with negation
 
-**Syntax**
+**Syntax**    
 ` constraint const_name { !(variable inside { values or range });}`
 
 **Lab link**
