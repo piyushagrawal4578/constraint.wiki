@@ -12,25 +12,40 @@ The := operator assigns the specified weight to the item or, if the item is a ra
 
 `value := weightage`
 
-  Value - Random value of the variable
-  Weightage - weight for random variable i.e. occurrence of value can be specified
+ Value - Random value of the variable       
+ Weightage - weight for random variable i.e. occurrence of value can be specified
 
 **Example:**
 
 In this example, the weight of 5 is 10, while 8 through 10 is 20, for a total of 70.   
-Hence the probability of choosing 5 is 10/70 and the probability of choosing a value between 8 and 10 is 20/70. In this 8 through 10 have appeared more than 5 because they have a higher weight and are choosen more often. 
-
-     packet dist {5 := 10, [8:10] := 20};
+Hence the probability of choosing 5 is 10/70 and the probability of choosing a value between 8 and 10 is 20/70. In this 8 through 10 have appeared more than 5 because they have a higher weight and are chosen more often.
  
-      for packet == 5 , weight 10
-
-      packet == 8 , weight 20
-
-      packet == 9 , weight 20
-
-      packet == 10 , weight 20
-
-
+            class myWorld;
+            // random variable declared using the rand keyword
+            rand bit [3:0] value1;
+            //constraint block
+            //In this, the weight of 1 is 30,6 is 40 and 7 is 20
+            //while 2 through 5 is 60
+    
+            constraint m_var { value1 dist { 1:=30, [2:5]:=40, 6:=70, 7:=20};}
+            endclass
+ 
+             module top;
+             initial begin
+             int i;
+            //Here,we need to create handle
+            //handle name is world
+             myWorld world;
+            // memory allocation to the handle
+            world = new();
+            $display("-----Output for := opearator-----");
+            $display("The occurence of '6' is more as '6' has more weight");
+            for(int i =0; i<10; i++) begin
+            void'( world.randomize());
+            $display("[%0t] @ iteration %0d  -----> value1=%0d",$time,i,world.value1);
+            end
+            end
+           endmodule
 
 **GitHub Lab code link**
 
