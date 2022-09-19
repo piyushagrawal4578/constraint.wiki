@@ -1,15 +1,20 @@
 # Weighted Distribution
-The dist operator allows you to create weighted distribution. **dist** is an operator that takes a list of values and weights.
+The dist operator allows you to create the weighted distribution. **dist** is an operator that takes a list of values and weights, separated by **:=** or **:/** operator.
 The value which is more weight, the occurrence of that value in randomization is more. The **dist** operator is helpful whenever to have weighted distribution during randomization. 
 
 There are two types of distribution operators
 
 ## 1.  := operator
-The  := operator assigns the specified weight to the item or , if the item is a range , specified value to every value in the range. 
+The := operator assigns the specified weight to the item or, if the item is a range, specified value to every value in the range. 
 
 **Syntax**
 
 `value := weight`
+
+**Example:**
+
+In this example, the weight of 5 is 10, while 8 through 10 is 20, for a total of 70.   
+Hence the probability of choosing 5 is 10/70 and the probability of choosing a value between 8 and 10 is 20/70. In this 8 through 10 have appeared more than 5 because they have a higher weight and are choosen more often. 
 
      packet dist {5 := 10, [8:10] := 20};
  
@@ -21,22 +26,30 @@ The  := operator assigns the specified weight to the item or , if the item is a 
 
       packet == 10 , weight 20
 
-**Lab link**
+**GitHub Lab code link**
 
-**lab output link**
+**GitHub lab Output link**
 
 
 ## 2. :/ operator
 
 The :/ operator assigns the specified weight to the item or,  if the item is a range,  to the range as a whole. If there are n values in the range, the weight of each value is range_weight / n
 
-For range of value ([ range1 : range2]);
-
+For range of value ([ range1 : range2]);     
 assign weight/ (num of value) to each value in that range.
 
 **Syntax**
 
 ` value :/ weight`
+
+**Example**
+
+In this example, the weight of 5 is 10 while 10 through 12 share a total weight of 8, thus having 8/3 each.  
+Hence the probability of choosing 5 is 10/18, and the probability of choosing a value between 10 and 12 is 8/18.    
+In this, 5 has appeared more than the other because it has the highest weight.
+
+
+
 
         var dist { 5 :/ 10, [10:12] :/ 8 };
 
