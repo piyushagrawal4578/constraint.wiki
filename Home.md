@@ -211,7 +211,9 @@ If the expression on the LHS of implication operator **->** is true , then the c
             endmodule
 
 
-**Output snap:**
+**Output snap:**   
+![fff-Page-6 drawio (2)](https://user-images.githubusercontent.com/110447788/191235603-76cca8e3-926f-49da-ac08-9a18677a563a.png)
+
 
 **GitHub Lab code link**
 
