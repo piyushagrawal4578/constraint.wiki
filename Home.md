@@ -111,7 +111,7 @@ Hence the probability of choosing 1 is 30/150, 6 is 40/150,  7 is 20/150 and the
 In this, 6 has appeared more than the other because it has the highest weight.
 
 **Output Snap:**  
-The below figure shows the output of the weighted distribution with /= operator.
+The below figure shows the output of the weighted distribution with :/ operator.
 
  
 ![fff-Page-4 drawio](https://user-images.githubusercontent.com/110447788/191232923-542605a3-fe78-4d93-b38f-e3ca2ee6a87d.png)
@@ -135,7 +135,7 @@ The implication operator **->** is used in a constraint expression to show the c
 If the expression on the LHS of implication operator **->** is true, then the constraint expression on the RHS will be satisfied. If the LHS is not true, then the RHS expression is not considered.
 
 **Syntax:**
-
+`constraint const_name { (variable1) -> (variable2) }
 
 **Example:**
                
@@ -168,6 +168,9 @@ If the expression on the LHS of implication operator **->** is true, then the co
             end
             endmodule
 
+In the above example, we declared a class, class name is ABC in which two variables value1 and value2 are declared. In the constraint block, value1 has declared the range by using the inside keyword.        
+In this, if the value1 lies between the range of 1 and 5 then the value2 is always less than 8.    
+If the value1 does not lie between the range of 1 and 5 then the value2 is always greater than 8.     
 
 **Output snap:**    
 The below figure shows the output of the implication constraint.
@@ -219,6 +222,10 @@ The below figure shows the output of the implication constraint.
             $display("-----------------------------------------------");
             end
             endmodule
+
+In the above example,  we declared a class, class name is basic in which two variables value1 and value2 are declared. In the constraint block, we are using the if-else condition .   
+In the if statement, value1 has declared a range with the use of the inside keyword, and if the range lies between 3 and 9 then the value2 will always 1 and if the range does not lie between the range of 3 and 9 then the value2 always be 0.
+
 
 
 **Output snap:**   
@@ -406,3 +413,8 @@ The below figure shows the output of the bidirectional constraint.
 **GitHub lab code link:**
 
 **GitHub lab Output link:**
+
+
+### foreach constraint     
+The foreach constructs  iterates over the elements of an array,
+
