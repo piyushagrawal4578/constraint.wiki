@@ -12,9 +12,6 @@ The := operator assigns the specified weight to the item or, if the item is a ra
 
 `value := weightage`
 
- Value - Random value of the variable       
- Weightage - weight for random variable i.e. occurrence of value can be specified
-
  * **Example:**  
       
             class myWorld;
@@ -62,9 +59,6 @@ The below figure shows the output of the weighted distribution with := operator.
 ## 2. :/ operator
 
 The :/ operator assigns the specified weight to the item or,  if the item is a range,  to the range as a whole. If there are n values in the range, the weight of each value is range_weight / n
-
-For range of value ([ range1 : range2]);     
-assign weight/ (num of value) to each value in that range.
 
 **Syntax**
 
