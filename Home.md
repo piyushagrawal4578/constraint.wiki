@@ -47,7 +47,9 @@ The := operator assigns the specified weight to the item or, if the item is a ra
 In this example, the weight of 1 is 30, 6 is 70, and 7 is 20  while 2 through 5 is 40, for a total of 280.   
 Hence the probability of choosing 1 is 30/280, 6 is 70/280, 7 is 20/280 and the probability of choosing a value between 2 and 5 is 40/280. In this 6 have appeared more because they have a higher weight and are chosen more often.
 
-**Output snap:**
+**Output snap:** 
+![fff-Page-3 drawio](https://user-images.githubusercontent.com/110447788/191230064-f30d3653-31f6-4f48-b3c2-92ddeda93c39.png)
+
 
 **GitHub Lab code link**
 
@@ -105,7 +107,9 @@ In this example, the weight of 1 is 30, 6 is 40, and 7 is 20, while 2 through 5 
 Hence the probability of choosing 1 is 30/150, 6 is 40/150,  7 is 20/150 and the probability of choosing a value between 2 and 5 is 60/150.    
 In this, 6 has appeared more than the other because it has the highest weight.
 
-**Output Snap:**
+**Output Snap:**   
+![fff-Page-4 drawio](https://user-images.githubusercontent.com/110447788/191232923-542605a3-fe78-4d93-b38f-e3ca2ee6a87d.png)
+
 
 **GitHub Lab code link**
 
@@ -283,7 +287,10 @@ In the above example,
 
 
 
-**Output snap:**
+**Output snap:** 
+
+![fff drawio](https://user-images.githubusercontent.com/110447788/191229181-0b269a8a-9310-46f3-8b97-331a022af816.png)
+
 
 **GitHub Lab code link**
 
@@ -330,7 +337,9 @@ If we want to generate a value that should not be inside a range of values (rang
 
 In the above example,
 
-**Output snap:**
+**Output snap:**    
+![fff-Page-2 drawio](https://user-images.githubusercontent.com/110447788/191229816-41c7a2a5-bb4a-4c2e-be51-ee747a4ea36c.png)
+
 
 **GitHub Lab code link:**
 
@@ -372,5 +381,9 @@ Constraints solve parallelly for all random variables and make sure no constrain
             endmodule
        
 
+**Output snap:**
+![fff-Page-5 drawio](https://user-images.githubusercontent.com/110447788/191233065-f717f5f6-9208-4c68-9008-f5f3c9062d3e.png)
 
+**GitHub lab code link:**
 
+**GitHub lab Output link:**
