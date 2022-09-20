@@ -417,6 +417,7 @@ The foreach constructs  iterates over the elements of an array,
 **Syntax:**
 
 * **Example:**
+
                //class declaration
                class value;
                //random variable declared using rand keyword
