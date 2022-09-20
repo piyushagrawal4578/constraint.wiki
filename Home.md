@@ -49,6 +49,7 @@ The below figure shows the output of the weighted distribution with := operator.
 
 ![fff-Page-3 drawio](https://user-images.githubusercontent.com/110447788/191230064-f30d3653-31f6-4f48-b3c2-92ddeda93c39.png)
 
+                                       Fig-:
 
 
 **GitHub Lab File link**
@@ -106,6 +107,7 @@ The below figure shows the output of the weighted distribution with :/ operator.
  
 ![fff-Page-4 drawio](https://user-images.githubusercontent.com/110447788/191232923-542605a3-fe78-4d93-b38f-e3ca2ee6a87d.png)
 
+                           Fig-:
 
 **GitHub Lab File link**
 
@@ -167,6 +169,7 @@ The below figure shows the output of the implication constraint.
 
 ![fff-Page-7 drawio](https://user-images.githubusercontent.com/110447788/191240436-0fbc7179-7ffd-437e-8e0c-9bebfd59475e.png)
 
+                            Fig-:
 
 **GitHub Lab file link:**
 
@@ -223,38 +226,11 @@ The below figure shows the output of the if-else constraint.
 
 ![fff-Page-6 drawio (2)](https://user-images.githubusercontent.com/110447788/191235603-76cca8e3-926f-49da-ac08-9a18677a563a.png)
 
+                                 Fig-:
 
 **GitHub Lab File link**
 
 **GitHub Lab Output link**
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # Inside constraint
 The inside keyword is used to check if a given value lies within the range.
@@ -445,11 +421,14 @@ The foreach constructs  iterates over the elements of an array,
              $display("\t s_array2=%0p" , val.s_array2);
              $display("-------------------------------");
 
+In the above example, we declared a class and the class name is value in which two fixed array are defined
+
+
  * **Output snap:**     
 The below figure shows the output of the foreach constraint.     
 ![fff-Page-8 drawio](https://user-images.githubusercontent.com/110447788/191323141-af0fbc8d-4923-4a90-aaf4-8e022372ec31.png)
 
-
+                                         Fig-:
 
 **GitHub Lab File link:**
 
