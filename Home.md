@@ -176,16 +176,38 @@ In the inside block, we write inside keyword followed by curly braces{}
 
 **Example:**
 
+              // class declaration
+              class PQR;
+              // random variable declared using the rand keyword
+              rand bit [3:0] var1;
+              //constraint block
+              constraint C1 {(var1 inside {[3:9]});}
+              endclass
 
-                int i ;
-                class1 pqr;
-                pqr=new(); 
-    $display("-----Output for inside constraint-----");
- 
-           for (int i =1; i<7;i++)begin
-       //The .randomize() function is used to randomize properties of an object of a class    
-              void'(pqr.randomize());      
-        $display("[%0t] @ iteration: %0d -----> var1=%0d",$time,i,pqr.var1);
+              module top;
+              initial begin
+              int i;
+              //Here, we need to create handle
+              //handle name is pkt
+              PQR pqr;
+              //memory allocation to the handle
+              pqr=new();
+              $display("-------Output for  inside constraint-------");
+              $display("-------------------------------------------");
+              for(int i =1; i<7;i++)begin
+              // The .randomize() function is used to randomize properties of an object of a class
+              void'(pqr.randomize());
+              $display("[%0t] @ iteration: %0d -----> var1=%0d",$time,i,pqr.var1);
+              end
+              $display("-------------------------------------------");
+              end
+              endmodule
+
+In the above example, 
+
+
+
+**Output snap:**
 
 **GitHub Lab code link**
 
@@ -200,14 +222,79 @@ If we want to generate a value that should not be inside a range of values (rang
 **Syntax**    
 ` constraint const_name { !(variable inside { values or range });}`
 
-**Lab link**
+**Example:**
 
-**lab output link**
+              // class declaration
+              class PQR;
+              // random variable declared using the rand keyword
+              rand bit [3:0] var2;
+              //constraint block
+              //here we use, not symbol before the inside keyword
+              constraint C1 {!(var2 inside {[3:9]});}
+              endclass
+              module top;
+              initial begin
+              int i;
+              //Here, we need to create handle
+              //handle name is pkt
+              PQR pqr;
+             //memory allocation to the handle
+             pqr=new();
+             $display("-----Output for invert inside constraint-----");
+             $display("---------------------------------------------");
+             for(int i =1; i<7;i++)
+             begin
+             // The .randomize() function is used to randomize properties of an object of a class
+             void'(pqr.randomize());
+             $display("[%0t] @ iteration: %0d -----> var2=%0d",$time,i,pqr.var2);
+             end
+             $display("---------------------------------------------");
+             end
+             endmodule
+
+In the above example,
+
+**Output snap:**
+
+**GitHub Lab code link:**
+
+**GitHub lab Output link:**
 
 ### Bidirectional constraint     
 Constraints are solved bidirectionally, which means constraints on all random variables will be solved parallel.    
 Constraints solve parallelly for all random variables and make sure no constraint fails.
 
+**Example:**
+
+              //class declaration
+              class items;
+              // random variable declared by using rand keyword
+              rand bit [3:0] value1;
+              //constraint block
+              constraint addr_mode1 { value1 > 5;
+                         value1 <12;}
+              constraint addr_mode2 {value1>6;}
+              endclass
+              // module name is constraint_top
+              module constraint_top;
+               initial begin
+              int i;
+             //Here,we need to create handle
+             //handle name is item
+             items  item;
+             //memory allocation to the handle
+             item = new();
+             $display(" -----Output for bidirectional constraint-----");
+             $display(" -----constraint 1 & 2 limits the value to 7,8,9,10 and 11-----");
+             $display("----------------------------------------------------------------");
+             for (int i =1;i<10;i++) begin
+             void'(item.randomize());
+            $display("[%0t] @ iteration %0d -----> value1 = %0d",$time, i, item.value1);
+            end
+            $display("----------------------------------------------------------------");
+            end
+            endmodule
+       
 
 
 
