@@ -30,13 +30,13 @@ The := operator assigns the specified weight to the item or, if the item is a ra
              module top;
              initial begin
              int i;
-            //Here,we need to create handle
+            //Here, we need to create a handle
             //handle name is world
              myWorld world;
             // memory allocation to the handle
             world = new();
-            $display("-----Output for := opearator-----");
-            $display("The occurence of '6' is more as '6' has more weight");
+            $display("-----Output for := operator-----");
+            $display("The occurrence of '6' is more as '6' has more weight");
             for(int i =0; i<10; i++) begin
             void'( world.randomize());
             $display("[%0t] @ iteration %0d  -----> value1=%0d",$time,i,world.value1);
@@ -78,15 +78,15 @@ Weightage - weight for random variable i.e. occurrence of value can be specified
              //random variable declared using the rand keyword
              rand bit [3:0] value1;
              //constraint block
-             //In this, the weight of 1 is 30, 6 is 40 and 7 is 20
-             //while 2 through 5 shares a total weight of 60
+             //In this, the weight of 1 is 30, 6 is 40, and 7 is 20
+             //while 2 through 5 share a total weight of 60
              constraint m_var { value1 dist { 1:/30, [2:5]:/60, 6:/40, 7:/20};} 
              endclass
              //module name is top
              module top;
              initial begin
              int i;
-             //Here,we need to create handle
+             //Here, we need to create a handle
              //handle name is world
              myWorld world;
  
@@ -124,9 +124,9 @@ implication operator is denoted by the symbol **->**
 
 ## Implication operator 
 
-The implication operator **->** is used in a constraint expression to show conditional relationship between two variables . The implication operator is placed between the expression and constraint.
+The implication operator **->** is used in a constraint expression to show the conditional relationship between two variables. The implication operator is placed between the expression and constraint.
 
-If the expression on the LHS of implication operator **->** is true , then the constraint expression on the RHS will be satisfied. If the LHS is not true, then RHS expression is not considered.
+If the expression on the LHS of implication operator **->** is true, then the constraint expression on the RHS will be satisfied. If the LHS is not true, then the RHS expression is not considered.
 
 **Syntax:**
 
@@ -139,7 +139,7 @@ If the expression on the LHS of implication operator **->** is true , then the c
             rand bit [2:0] value1;
             rand bit [3:0] value2;
             //constraint block
-            //implication operator is used to mention condition between
+            //implication operator is used to mention conditions between
             //two variables value1 and value2
             constraint c_mode { (value1 inside {[1:5]}) -> (value2 <8);}
             endclass
@@ -147,7 +147,7 @@ If the expression on the LHS of implication operator **->** is true , then the c
             module top;
             initial begin
             int i;
-            //Here, we need to declare handle
+            //Here, we need to declare a handle
             //handle name is abc
             ABC abc;
             // memory allocation to the handle
@@ -163,7 +163,9 @@ If the expression on the LHS of implication operator **->** is true , then the c
             endmodule
 
 
-**Output snap:**
+**Output snap:**    
+![fff-Page-7 drawio](https://user-images.githubusercontent.com/110447788/191240436-0fbc7179-7ffd-437e-8e0c-9bebfd59475e.png)
+
 
 **GitHub Lab code link:**
 
@@ -179,7 +181,7 @@ If the expression on the LHS of implication operator **->** is true , then the c
              // class declaration
              class basic;
              //value1 & value2 are the variables
-             //random variable are created by rand keyword
+             //random variables are created by rand keyword
              rand bit [3:0] value1;
              rand bit [2:0] value2;
              constraint c_var {
@@ -193,7 +195,7 @@ If the expression on the LHS of implication operator **->** is true , then the c
              module top;
              int i=1;
              initial begin
-             //here, we need to create handle
+             //here, we need to create a handle
              //handle name is pkt
              basic pkt;
             // memory allocation to the handle
@@ -269,7 +271,7 @@ In the inside block, we write inside keyword followed by curly braces{}
               module top;
               initial begin
               int i;
-              //Here, we need to create handle
+              //Here, we need to create a handle
               //handle name is pkt
               PQR pqr;
               //memory allocation to the handle
@@ -320,7 +322,7 @@ If we want to generate a value that should not be inside a range of values (rang
               module top;
               initial begin
               int i;
-              //Here, we need to create handle
+              //Here, we need to create a handle
               //handle name is pkt
               PQR pqr;
              //memory allocation to the handle
@@ -366,8 +368,8 @@ Constraints solve parallelly for all random variables and make sure no constrain
               module constraint_top;
                initial begin
               int i;
-             //Here,we need to create handle
-             //handle name is item
+             //Here, we need to create a handle
+             //handle name is an item
              items  item;
              //memory allocation to the handle
              item = new();
