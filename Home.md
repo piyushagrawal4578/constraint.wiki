@@ -64,10 +64,6 @@ The :/ operator assigns the specified weight to the item or,  if the item is a r
 
 ` value :/ weightage`
 
-Value - Random value of the variable       
-Weightage - weight for random variable i.e. occurrence of value can be specified
-
-
  * **Example**
 
              //class declaration
@@ -298,7 +294,8 @@ In the inside block, we write inside keyword followed by curly braces{}
               end
               endmodule
 
-In the above example, 
+In the above example, we declared a class, the class name is PQR in which variable var1 is declared. In the constraint block, we are declaring a range by the use of an inside keyword and the range lies between 3 and 9.      
+In this, the random value will be printed between the 3 and 9.
 
 
 
@@ -351,7 +348,9 @@ If we want to generate a value that should not be inside a range of values (rang
              end
              endmodule
 
-In the above example,
+In the above example, we declared a class, the class name is PQR in which variable var2 is declared. In the constraint block, we are declaring a range by the use of an inside keyword with the negation and the range lies between 3 and 9. If we want to generate a value that should not be inside a range of values, here we can use the inside operator with negation.      
+In this, the random value will be printed that does not lie in range because of use of inside keyword with negation.
+     
 
 * **Output snap:**    
 The below figure shows the output of the inverted inside constraint.
@@ -398,6 +397,9 @@ Constraints solve parallelly for all random variables and make sure no constrain
             end
             endmodule
        
+In the above example, we declared a class, the class name is item in which variable value1 is declared. In the constraint blocks, we are giving some conditions in both constraints. Constraints on all random variables will be solved parallel.  
+In this, constraint 1 & 2 limits the value to 7,8,9,10 and 11.
+
 
 * **Output snap:**      
 The below figure shows the output of the bidirectional constraint.
@@ -412,3 +414,18 @@ The below figure shows the output of the bidirectional constraint.
 ### foreach constraint     
 The foreach constructs  iterates over the elements of an array,
 
+**Syntax:**
+
+* **Example:**
+
+
+
+ * **Output snap:**     
+The below figure shows the output of the foreach constraint.
+
+![11 9](https://user-images.githubusercontent.com/110447788/191322456-fc09d760-4615-4095-ac02-b91545674b4d.png)
+
+
+**GitHub Lab File link:**
+
+**GitHub Lab Output link:**
