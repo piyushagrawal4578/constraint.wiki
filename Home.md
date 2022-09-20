@@ -134,8 +134,8 @@ The implication operator **->** is used in a constraint expression to show the c
 
 If the expression on the LHS of implication operator **->** is true, then the constraint expression on the RHS will be satisfied. If the LHS is not true, then the RHS expression is not considered.
 
-**Syntax:**
-`constraint const_name { (variable1) -> (variable2) }
+**Syntax:**        
+`constraint const_name { (variable1) -> (variable2) }`
 
 **Example:**
                
