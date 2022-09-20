@@ -124,14 +124,84 @@ The implication operator **->** is used in a constraint expression to show condi
 
 If the expression on the LHS of implication operator **->** is true , then the constraint expression on the RHS will be satisfied. If the LHS is not true, then RHS expression is not considered.
 
-**Lab link**
+**Example:**
+               
+             //class declaration
+            class ABC;
+            // random variable declared using rand keyword
+            rand bit [2:0] value1;
+            rand bit [3:0] value2;
+            //constraint block
+            //implication operator is used to mention condition between
+            //two variables value1 and value2
+            constraint c_mode { (value1 inside {[1:5]}) -> (value2 <8);}
+            endclass
+            // module name is top
+            module top;
+            initial begin
+            int i;
+            //Here, we need to declare handle
+            //handle name is abc
+            ABC abc;
+            // memory allocation to the handle
+            abc = new();
+            $display("-----Output for implication constraint-----");
+            $display("-------------------------------------------");
+            for(int i = 0; i< 10 ; i++) begin
+            void'(abc.randomize());
+            $display("[%0t] @ iteration %0d -----> value1=%0d , value2=%0d" ,$time,i, abc.value1, abc.value2);
+            end
+            $display("--------------------------------------------");
+            end
+            endmodule
 
-**lab output link**
+
+**Output snap:**
+
+**GitHub Lab code link:**
+
+**GitHub lab Output link:**
 
 
 ## if-else Constraint
  The **if-else**  block allows conditional execution of constraint. If the expression is true, all the constraints in the first constraint-block must be satisfied, otherwise, all the constraints in the optional else constraint must be satisfied.  
 
+
+**Example:**
+     
+             // class declaration
+             class basic;
+            //value1 & value2 are the variables
+            //random variable are created by rand keyword
+            rand bit [3:0] value1;
+            rand bit [2:0] value2;
+            constraint c_var {
+                              if(value1 inside {[4'h3:4'h9]})
+                               value2 == 1;
+                             else {
+                                   value2 == 0;}
+                            }
+            endclass
+            //module name is top
+            module top;
+            int i=1;
+            initial begin
+           //here, we need to create handle
+           //handle name is pkt
+           basic pkt;
+          // memory allocation to the handle
+          pkt = new();
+          $display("-----Output for if else constraint-----");
+          $display("If the value1 lies between the 3 to 9, ");
+         $display(" then value2 will be 1 otherwise 0 ");
+         $display("-----------------------------------------------");
+         for (int i=0;i<5;i++)begin
+         void'( pkt.randomize());
+        $display("[%0t] @ iteration %0d ----->  value1=%0d, value2 = %0d",$time,i,pkt.value1,pkt.value2);
+        end
+        $display("-----------------------------------------------");
+        end
+       endmodule
 
 **GitHub Lab code link**
 
