@@ -15,7 +15,7 @@ The := operator assigns the specified weight to the item or, if the item is a ra
  Value - Random value of the variable       
  Weightage - weight for random variable i.e. occurrence of value can be specified
 
-**Example:**  
+ * **Example:**  
       
             class myWorld;
             // random variable declared using the rand keyword
@@ -47,16 +47,16 @@ The := operator assigns the specified weight to the item or, if the item is a ra
 In this example, the weight of 1 is 30, 6 is 70, and 7 is 20  while 2 through 5 is 40, for a total of 280.   
 Hence the probability of choosing 1 is 30/280, 6 is 70/280, 7 is 20/280 and the probability of choosing a value between 2 and 5 is 40/280. In this 6 have appeared more because they have a higher weight and are chosen more often.
 
-**Output snap:**     
+ * **Output snap:**     
 The below figure shows the output of the weighted distribution with := operator.
 
 ![fff-Page-3 drawio](https://user-images.githubusercontent.com/110447788/191230064-f30d3653-31f6-4f48-b3c2-92ddeda93c39.png)
 
 
 
-**GitHub Lab code link**
+**GitHub Lab File link**
 
-**GitHub lab Output link**
+**GitHub Lab Output link**
 
 
 ## 2. :/ operator
@@ -74,7 +74,7 @@ Value - Random value of the variable
 Weightage - weight for random variable i.e. occurrence of value can be specified
 
 
-**Example**
+ * **Example**
 
              //class declaration
              class myWorld;
@@ -110,16 +110,16 @@ In this example, the weight of 1 is 30, 6 is 40, and 7 is 20, while 2 through 5 
 Hence the probability of choosing 1 is 30/150, 6 is 40/150,  7 is 20/150 and the probability of choosing a value between 2 and 5 is 60/150.    
 In this, 6 has appeared more than the other because it has the highest weight.
 
-**Output Snap:**  
+ * **Output Snap:**  
 The below figure shows the output of the weighted distribution with :/ operator.
 
  
 ![fff-Page-4 drawio](https://user-images.githubusercontent.com/110447788/191232923-542605a3-fe78-4d93-b38f-e3ca2ee6a87d.png)
 
 
-**GitHub Lab code link**
+**GitHub Lab File link**
 
-**GitHub lab Output link**
+**GitHub Lab Output link**
 
 
 # Implication Constraint
@@ -137,7 +137,7 @@ If the expression on the LHS of implication operator **->** is true, then the co
 **Syntax:**        
 `constraint const_name { (variable1) -> (variable2) }`
 
-**Example:**
+ * **Example:**
                
              //class declaration
             class ABC;
@@ -172,22 +172,22 @@ In the above example, we declared a class, class name is ABC in which two variab
 In this, if the value1 lies between the range of 1 and 5 then the value2 is always less than 8.    
 If the value1 does not lie between the range of 1 and 5 then the value2 is always greater than 8.     
 
-**Output snap:**    
+ * **Output snap:**    
 The below figure shows the output of the implication constraint.
 
 ![fff-Page-7 drawio](https://user-images.githubusercontent.com/110447788/191240436-0fbc7179-7ffd-437e-8e0c-9bebfd59475e.png)
 
 
-**GitHub Lab code link:**
+**GitHub Lab file link:**
 
-**GitHub lab Output link:**
+**GitHub Lab Output link:**
 
 
 ## if-else Constraint
  The **if-else**  block allows conditional execution of constraint. If the expression is true, all the constraints in the first constraint-block must be satisfied, otherwise, all the constraints in the optional else constraint must be satisfied.  
 
 
-**Example:**
+ * **Example:**
      
              // class declaration
              class basic;
@@ -223,20 +223,20 @@ The below figure shows the output of the implication constraint.
             end
             endmodule
 
-In the above example,  we declared a class, class name is basic in which two variables value1 and value2 are declared. In the constraint block, we are using the if-else condition .   
-In the if statement, value1 has declared a range with the use of the inside keyword, and if the range lies between 3 and 9 then the value2 will always 1 and if the range does not lie between the range of 3 and 9 then the value2 always be 0.
+In the above example,  we declared a class, class name is basic in which two variables value1 and value2 are declared. In the constraint block, we are using the if-else condition.   
+In the if statement, the value1 has declared a range with the use of the inside keyword, and if the range lies between 3 and 9 then the value2 will always be 1 and if the range does not lie between the range of 3 and 9 then the value2 always be 0.
 
 
 
-**Output snap:**   
+ * **Output snap:**   
 The below figure shows the output of the if-else constraint.
 
 ![fff-Page-6 drawio (2)](https://user-images.githubusercontent.com/110447788/191235603-76cca8e3-926f-49da-ac08-9a18677a563a.png)
 
 
-**GitHub Lab code link**
+**GitHub Lab File link**
 
-**GitHub lab Output link**
+**GitHub Lab Output link**
 
 
 
@@ -275,7 +275,7 @@ In the inside block, we write inside keyword followed by curly braces{}
  
  `constraint const_name { variable inside { values or range };}`
 
-**Example:**
+ * **Example:**
 
               // class declaration
               class PQR;
@@ -308,15 +308,15 @@ In the above example,
 
 
 
-**Output snap:**      
+* **Output snap:**      
 The below figure shows the output of the inside constraint.
 
 ![fff drawio](https://user-images.githubusercontent.com/110447788/191229181-0b269a8a-9310-46f3-8b97-331a022af816.png)
 
 
-**GitHub Lab code link**
+**GitHub Lab File link**
 
-**GitHub lab Output link**
+**GitHub Lab Output link**
 
 
 # Inverted inside
@@ -327,7 +327,7 @@ If we want to generate a value that should not be inside a range of values (rang
 **Syntax**    
 ` constraint const_name { !(variable inside { values or range });}`
 
-**Example:**
+* **Example:**
 
               // class declaration
               class PQR;
@@ -359,21 +359,21 @@ If we want to generate a value that should not be inside a range of values (rang
 
 In the above example,
 
-**Output snap:**    
+* **Output snap:**    
 The below figure shows the output of the inverted inside constraint.
 
 ![fff-Page-2 drawio](https://user-images.githubusercontent.com/110447788/191229816-41c7a2a5-bb4a-4c2e-be51-ee747a4ea36c.png)
 
 
-**GitHub Lab code link:**
+**GitHub Lab File link:**
 
-**GitHub lab Output link:**
+**GitHub Lab Output link:**
 
 ### Bidirectional constraint     
 Constraints are solved bidirectionally, which means constraints on all random variables will be solved parallel.    
 Constraints solve parallelly for all random variables and make sure no constraint fails.
 
-**Example:**
+* **Example:**
 
               //class declaration
               class items;
@@ -405,14 +405,14 @@ Constraints solve parallelly for all random variables and make sure no constrain
             endmodule
        
 
-**Output snap:**      
+* **Output snap:**      
 The below figure shows the output of the bidirectional constraint.
 
 ![fff-Page-5 drawio](https://user-images.githubusercontent.com/110447788/191233065-f717f5f6-9208-4c68-9008-f5f3c9062d3e.png)
 
-**GitHub lab code link:**
+**GitHub Lab File link:**
 
-**GitHub lab Output link:**
+**GitHub Lab Output link:**
 
 
 ### foreach constraint     
