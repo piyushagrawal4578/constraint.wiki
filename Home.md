@@ -387,10 +387,13 @@ The below figure shows the output of the bidirectional constraint.
 **GitHub Lab Output link:**
 
 
-### foreach constraint     
-The foreach constructs  iterates over the elements of an array,
+### foreach constraint    
+ 
+The foreach constructs iterate over the elements of an array and assign all the values of each element to that of its index.      
+The foreach loop iterates over the elements of an array, so constraints with the foreach loop are called Iterative constraints
 
-**Syntax:**
+**Syntax:**      
+`constraint constraint_name { foreach ( variable[iterator] )  variable[iterator] <..conditions..>  }`
 
 * **Example:**
 
@@ -427,7 +430,9 @@ and set each element to the value of its particular index
 
 
  * **Output snap:**     
-The below figure shows the output of the foreach constraint.     
+
+The below figure shows the output of the foreach constraint. 
+    
 ![fff-Page-8 drawio](https://user-images.githubusercontent.com/110447788/191323141-af0fbc8d-4923-4a90-aaf4-8e022372ec31.png)
 
                                          Fig-:
