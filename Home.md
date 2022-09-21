@@ -446,3 +446,52 @@ The below figure shows the output of the foreach constraint.
 **GitHub Lab File link:**
 
 **GitHub Lab Output link:**
+
+**Array reduction iterative constraint**
+
+An array reduction operator can be used with the with clause such that it iterates over each element of the array and include it in the constraint solver.
+
+* **Example:**     
+Let's take an example of array reduction iterative constraint for a better understanding.
+       
+                // class declaration
+                class class1;
+                //random variable declared using rand keyword
+                //Here,we declared two fixed size arrays
+                rand bit [3:0] array_1[4] ;
+                rand bit [3:0] array_2[5];
+                //constraint block
+                constraint const_1 { array_1.sum() with  (int'(item)) ==20;}
+                constraint const_2 { array_2.product() with  (int'(item)) ==50;}
+                endclass
+                //module name is top
+                module top;
+                initial begin
+                int i;
+                // here,we need to create handle
+                // handle name is pkt
+                class1 pkt;
+                //memory allocation to the handle
+                pkt = new();
+                $display(" In array_1 the all random values sum always equal to 20");
+                $display(" In array_2 the all random values product always equal to 50");
+                for(int i=1;i<=7;i++)begin
+                void'(pkt.randomize());
+                $display("------------------------------------------------------------");
+                $display("[%0t] @ iteration ------> %0d array_1 = %0p",$time ,i,pkt.array_1);
+                $display("[%0t] @ iteration ------> %0d array_2 = %0p",$time,i,pkt.array_2);
+                end
+                $display("------------------------------------------------------------");
+                end
+                endmodule
+
+In the above example, we declared a class and class name is class1 in which two fixed-size array is declared.     
+
+**Output snap:**
+The below figure shows the output of array reduction iterative constraint
+
+
+
+**GitHub lab file link:**
+
+GitHub lab Output link:**
