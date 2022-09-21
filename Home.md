@@ -49,7 +49,7 @@ The below figure shows the output of the weighted distribution with := operator.
 
 ![fff-Page-3 drawio](https://user-images.githubusercontent.com/110447788/191230064-f30d3653-31f6-4f48-b3c2-92ddeda93c39.png)
 
-                                       Fig-: 
+                                       Fig-: Output of := operator - The  occurrence of '6' is more because '6' has more weight
 
 
 **GitHub Lab File link**
@@ -107,7 +107,7 @@ The below figure shows the output of the weighted distribution with :/ operator.
  
 ![fff-Page-4 drawio](https://user-images.githubusercontent.com/110447788/191232923-542605a3-fe78-4d93-b38f-e3ca2ee6a87d.png)
 
-                           Fig-:
+                           Fig-: output of :/ operator- The occurrence of '6' is more because '6' has more weight
 
 **GitHub Lab File link**
 
@@ -169,7 +169,7 @@ The below figure shows the output of the implication constraint.
 
 ![fff-Page-7 drawio](https://user-images.githubusercontent.com/110447788/191240436-0fbc7179-7ffd-437e-8e0c-9bebfd59475e.png)
 
-                            Fig-:
+                            Fig-: Output of implication operator
 
 **GitHub Lab file link:**
 
@@ -226,7 +226,7 @@ The below figure shows the output of the if-else constraint.
 
 ![fff-Page-6 drawio (2)](https://user-images.githubusercontent.com/110447788/191235603-76cca8e3-926f-49da-ac08-9a18677a563a.png)
 
-                                 Fig-:
+                                 Fig-: Output of if-else constraint
 
 **GitHub Lab File link**
 
@@ -280,6 +280,7 @@ The below figure shows the output of the inside constraint.
 
 ![fff drawio](https://user-images.githubusercontent.com/110447788/191229181-0b269a8a-9310-46f3-8b97-331a022af816.png)
 
+                         Fig:- Output of inside constraint
 
 **GitHub Lab File link**
 
@@ -333,6 +334,7 @@ The below figure shows the output of the inverted inside constraint.
 
 ![fff-Page-2 drawio](https://user-images.githubusercontent.com/110447788/191229816-41c7a2a5-bb4a-4c2e-be51-ee747a4ea36c.png)
 
+                        Fig:- Output of inverted inside constraint
 
 **GitHub Lab File link:**
 
@@ -381,6 +383,8 @@ In this, constraint 1 & 2 limits the value to 7,8,9,10 and 11.
 The below figure shows the output of the bidirectional constraint.
 
 ![fff-Page-5 drawio](https://user-images.githubusercontent.com/110447788/191233065-f717f5f6-9208-4c68-9008-f5f3c9062d3e.png)
+                         
+                               Fig:- Output of bidirectional constraint
 
 **GitHub Lab File link:**
 
@@ -437,7 +441,7 @@ The below figure shows the output of the foreach constraint.
     
 ![fff-Page-8 drawio](https://user-images.githubusercontent.com/110447788/191323141-af0fbc8d-4923-4a90-aaf4-8e022372ec31.png)
 
-                                         Fig-:
+                                         Fig-: Output of foreach constraint
 
 **GitHub Lab File link:**
 
