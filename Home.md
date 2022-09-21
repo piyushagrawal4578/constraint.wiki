@@ -49,7 +49,7 @@ The below figure shows the output of the weighted distribution with := operator.
 
 ![fff-Page-3 drawio](https://user-images.githubusercontent.com/110447788/191230064-f30d3653-31f6-4f48-b3c2-92ddeda93c39.png)
 
-                                       Fig-:
+                                       Fig-: 
 
 
 **GitHub Lab File link**
@@ -399,10 +399,12 @@ The foreach loop iterates over the elements of an array, so constraints with the
 
                //class declaration
                class value;
-               //random variable declared using rand keyword
+               //random variable declared using rand keyword 
                rand bit [3:0] s_array1[4];
                rand bit [3:0] s_array2[5];
                //constraint block
+               //standard way to represent fixed array using  
+               //foreach conditional statement  
                constraint cons {foreach(s_array1[i])
                                  s_array1[i]==i;
                                 foreach (s_array2[i])
