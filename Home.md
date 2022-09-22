@@ -49,8 +49,10 @@ The below figure shows the output of the weighted distribution with := operator.
 
 ![fff-Page-3 drawio](https://user-images.githubusercontent.com/110447788/191230064-f30d3653-31f6-4f48-b3c2-92ddeda93c39.png)
 
-                                       Fig-: Output of := operator - The  occurrence of '6' is more because '6' has more weight
+                                       Fig-: Output of := operator 
 
+In the above example, we are using a := operator. In this, the 6 is more weight in comparison to the other ones.    
+The occurrence of 6 is more because 6 is more weight. 
 
 **GitHub Lab File link**
 
@@ -108,6 +110,9 @@ The below figure shows the output of the weighted distribution with :/ operator.
 ![fff-Page-4 drawio](https://user-images.githubusercontent.com/110447788/191232923-542605a3-fe78-4d93-b38f-e3ca2ee6a87d.png)
 
                            Fig-: output of :/ operator- The occurrence of '6' is more because '6' has more weight
+
+In the above example, we are using a :/ operator in which 6 is the highest weight.    
+In this, The occurrence of '6' is more because '6' has more weight in a comparison to others.
 
 **GitHub Lab File link**
 
@@ -169,6 +174,10 @@ The below figure shows the output of the implication constraint.
 
 ![fff-Page-7 drawio](https://user-images.githubusercontent.com/110447788/191240436-0fbc7179-7ffd-437e-8e0c-9bebfd59475e.png)
 
+In the above example, the implication operator is used in which we define two random variables value1 and value2.    
+In this, if the value1 lies between the range of 1 and 5 then the value2 is always less than 8.    
+If the value1 does not lie between the range of 1 and 5 then the value2 is always greater than 8.
+
                             Fig-: Output of implication operator
 
 **GitHub Lab file link:**
@@ -228,6 +237,9 @@ The below figure shows the output of the if-else constraint.
 
                                  Fig-: Output of if-else constraint
 
+In the above example, we declared a class in which two random variables are declared value1 and value2.    
+If the range lies between 3 and 9 then the value2 will always be 1 and if the range does not lie between the range of 3 and 9 then the value2 always be 0.
+
 **GitHub Lab File link**
 
 **GitHub Lab Output link**
@@ -281,6 +293,9 @@ The below figure shows the output of the inside constraint.
 ![fff drawio](https://user-images.githubusercontent.com/110447788/191229181-0b269a8a-9310-46f3-8b97-331a022af816.png)
 
                          Fig:- Output of inside constraint
+
+In the above example, we declared a class in which a random variable declared as var1.    
+ In this,we are declaring a range by the use of an inside keyword and the range lies between 3 and 9. The random value will be printed between 3 and 9.
 
 **GitHub Lab File link**
 
@@ -336,6 +351,10 @@ The below figure shows the output of the inverted inside constraint.
 
                         Fig:- Output of inverted inside constraint
 
+In the above example, we declared a class in which a random variable is declared as var2.     
+In this, the random value will be printed that does not lie in range because of use of inside keyword with negation.
+
+
 **GitHub Lab File link:**
 
 **GitHub Lab Output link:**
@@ -386,6 +405,9 @@ The below figure shows the output of the bidirectional constraint.
                          
                                Fig:- Output of bidirectional constraint
 
+
+In the above example, we declared a class in which a random variable is declared as a value1.  
+In this, constraint 1 & 2 limits the value to 7,8,9,10 and 11.
 **GitHub Lab File link:**
 
 **GitHub Lab Output link:**
