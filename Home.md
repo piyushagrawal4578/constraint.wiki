@@ -112,7 +112,7 @@ The below figure shows the output of the weighted distribution with :/ operator.
                            Fig-: output of :/ operator- The occurrence of '6' is more because '6' has more weight
 
 In the above example, we are using a :/ operator in which 6 is the highest weight.    
-In this, The occurrence of '6' is more because '6' has more weight in a comparison to others.
+In this, The occurrence of '6' is more because '6' has more weight in comparison to others.
 
 **GitHub Lab File link**
 
